@@ -1,0 +1,48 @@
+{
+  "ui_lang": "en",
+  "beep": true,
+  "autostart": false,
+  "hotkeys": {
+    "toggle_mic": "ctrl+shift+f7",
+    "toggle_game": "ctrl+shift+f8",
+    "toggle_all": "ctrl+shift+f9",
+    "clear": "ctrl+shift+f10",
+    "cycle_mic": "ctrl+shift+f11",
+    "cycle_game": "ctrl+shift+f12",
+    "panel": "ctrl+shift+f6"
+  },
+  "cycle": {
+    "mic": "hu,en",
+    "game": "en,hu"
+  },
+  "model": "small",
+  "device": "auto",
+  "compute": "default",
+  "mic": {
+    "enabled": true,
+    "lang": "auto",
+    "translate": false,
+    "device": null,
+    "thresh": 0.012
+  },
+  "game": {
+    "enabled": false,
+    "lang": "en",
+    "translate": false,
+    "device": "auto",
+    "thresh": 0.01
+  },
+  "overlay": {
+    "size": 85,
+    "hold": 12,
+    "lines": 3,
+    "labels": true,
+    "mic_label": "Dani",
+    "game_label": "GAME",
+    "mic_color": "#ffffff",
+    "game_color": "#ffe14d",
+    "bg_opacity": 45,
+    "position": "bottom",
+    "font": "Segoe UI"
+  }
+}
